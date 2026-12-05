@@ -22,7 +22,7 @@ jobs:
         run: pip install flet
 
       - name: Build Android APK
-        run: flet build apk
+        run: flet build apk --yes
         env:
           FLET_ANDROID_PERMISSIONS: android.permission.INTERNET
 
