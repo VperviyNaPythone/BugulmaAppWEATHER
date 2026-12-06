@@ -31,3 +31,4 @@ jobs:
         with:
           name: BugulmaWeatherAPP-apk
           path: build/apk/*.apk
+          
